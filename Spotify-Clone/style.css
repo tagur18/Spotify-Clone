@@ -1,0 +1,379 @@
+body {
+ margin: 0;
+font-family: "Montaga", serif;
+background-color: black;
+color: #fff;
+overflow: auto;
+  
+}
+.main {
+    display: flex;
+    height: 100vh;
+    
+}
+.side-bar{
+    background-color: black;
+    width: 390px;
+      color: white;
+    border-radius: 1rem;
+    margin-right: 1rem;
+}
+.content{
+    background-color: #121212;
+    flex : 1;
+    border-radius: 1rem;
+    overflow: auto;
+    padding : 0 1.5rem 0 1.5rem;
+}
+
+.player{
+    background-color : black;
+    position: fixed;
+    bottom: 0;
+    height: 70px;
+    width: 100%;
+}
+.nav{
+    background-color: #121212;
+     border-radius: 1rem; 
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     padding: 0.5rem 0.75rem ;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+}
+.nav-option{
+    line-height: 4rem;
+      opacity: 0.7; 
+    
+}
+.nav-option:hover{
+    opacity: 2;
+}
+.nav-option a{
+    font-size: 1.4rem;
+    margin-left: 1rem;
+
+}
+.nav-option i{
+      margin-left: 1rem; 
+      font-size: 2rem; 
+}
+.library{
+    background-color: #121212;
+    border-radius: 1rem;
+    height: 100%;
+     padding: 0.5rem 0.75rem ;
+    
+}
+.options{
+    display: flex;
+}
+.lib-options img{
+    height: 1.7rem;
+    width: 1.4rem; 
+ margin-left: 1.5rem;
+}
+.lib-options a{
+    height: 1.7rem;
+    width: 1.4rem;
+ margin-left: 1rem;
+ 
+}
+.options{
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+}
+ .icons{
+    opacity: 0.75;
+    font-size: 20px;
+    display: felx;
+    
+}
+ .icons:hover{
+    opacity: 1;
+    
+}
+.boxes{
+    height: 8rem;
+    background: color #232323;;
+     justify-content: center;
+    align-items: center; 
+    line-height: 1.7rem;
+    
+    padding: 0rem 1.25rem;
+}
+.box1{ 
+    font-size: 1.5rem;
+
+}
+.box2{
+    font-size: 0.8rem;
+    opacity: 0.75;
+
+}
+.badge{
+    background-color: rgb(240, 246, 244);
+    border: none;
+    border-radius: 100vh;
+    padding : 0.3rem 1rem;
+    margin-top: 0.5rem;
+    width: fit-content;
+    
+
+}
+.sticky{
+    position: sticky;
+    display: flex;
+    top: 0;
+    background-color: #121212;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 1rem 0;
+    z-index: 10;
+}
+.stickynav-icons{
+    font-size: 2rem;
+}
+.install button{
+    margin-right: 1rem;
+}
+.card{
+    background-color: #232323;
+    width: 150px;
+    border-radius: 0.5rem;
+     padding: 1rem ; 
+     margin-left: 1.5rem;
+}
+.cards-container{
+    display: flex;
+}
+.card-img{
+    width: 100%;
+     border-radius: 0.5rem;
+}
+.card-title{
+    font-weight: 600;
+}
+.card-info{
+    font-size: 0.7rem;
+    font-weight: 100;
+    opacity: 0.5;
+}
+
+.footer{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.line{
+    width: 90%;
+    height: 30%;
+    border: 1px solid white;
+    opacity: 0.4;
+      align-items: center;
+      margin-left: px;
+}
+
+/* PLAYER BAR */
+.player{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 90px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+    z-index: 100;
+}
+
+/* LEFT: ALBUM */
+.album{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 25%;
+}
+
+.album img{
+    border-radius: 5px;
+}
+
+.album h3{
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.album span{
+    font-size: 10px;
+    opacity: 0.7;
+}
+
+.album i{
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* CENTER CONTROLS */
+.playercontrols{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.player-control-icon{
+    height: 20px;
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.player-control-icon:hover{
+    opacity: 1;
+}
+
+.playback{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.playback span{
+    font-size: 10px;
+    opacity: 0.7;
+}
+
+.progress-bar{
+    width: 700px;
+}
+
+/* CENTER WRAPPER */
+.player-center{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* RIGHT ICONS */
+.end{
+    width: 25%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+.end i{
+    font-size: 16px;
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.end i:hover{
+    opacity: 1;
+}
+
+
+/* ============================
+   FULL RESPONSIVE MEDIA QUERIES
+   Works for Mobile, iPhone, Tablet, Laptop & Desktop
+============================ */
+
+/* MOBILE PHONES (Android + iPhone SE) */
+@media (max-width: 480px) {
+
+    .side-bar {
+        display: none;
+    }
+
+    .main {
+        flex-direction: column;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .player {
+        height: 70px;
+        padding: 8px;
+    }
+
+    .album,
+    .controls {
+        display: none;
+    }
+}
+
+
+/* iPHONES & LARGE PHONES */
+@media (min-width: 481px) and (max-width: 767px) {
+
+    .side-bar {
+        width: 60px;
+    }
+
+    .side-bar a {
+        display: none;
+    }
+
+    .main-content {
+        padding: 12px;
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .player {
+        height: 75px;
+    }
+}
+
+
+/* TABLETS & SMALL LAPTOPS */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .side-bar {
+        width: 200px;
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .player {
+        height: 80px;
+    }
+}
+
+
+/* LAPTOPS & DESKTOPS */
+@media (min-width: 1025px) {
+
+    .cards-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .player {
+        height: 90px;
+    }
+}
