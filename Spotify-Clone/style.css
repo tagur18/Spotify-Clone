@@ -181,7 +181,6 @@ a{
       margin-left: px;
 }
 
-/* PLAYER BAR */
 .player{
     position: fixed;
     bottom: 0;
@@ -196,7 +195,7 @@ a{
     z-index: 100;
 }
 
-/* LEFT: ALBUM */
+
 .album{
     display: flex;
     align-items: center;
@@ -223,7 +222,7 @@ a{
     cursor: pointer;
 }
 
-/* CENTER CONTROLS */
+
 .playercontrols{
     display: flex;
     justify-content: center;
@@ -257,7 +256,6 @@ a{
     width: 700px;
 }
 
-/* CENTER WRAPPER */
 .player-center{
     width: 50%;
     display: flex;
@@ -267,7 +265,6 @@ a{
     gap: 6px;
 }
 
-/* RIGHT ICONS */
 .end{
     width: 25%;
     display: flex;
@@ -287,12 +284,7 @@ a{
 }
 
 
-/* ============================
-   FULL RESPONSIVE MEDIA QUERIES
-   Works for Mobile, iPhone, Tablet, Laptop & Desktop
-============================ */
 
-/* MOBILE PHONES (Android + iPhone SE) */
 @media (max-width: 480px) {
 
     .side-bar {
@@ -323,8 +315,6 @@ a{
     }
 }
 
-
-/* iPHONES & LARGE PHONES */
 @media (min-width: 481px) and (max-width: 767px) {
 
     .side-bar {
@@ -349,7 +339,6 @@ a{
 }
 
 
-/* TABLETS & SMALL LAPTOPS */
 @media (min-width: 768px) and (max-width: 1024px) {
 
     .side-bar {
@@ -366,7 +355,6 @@ a{
 }
 
 
-/* LAPTOPS & DESKTOPS */
 @media (min-width: 1025px) {
 
     .cards-container {
